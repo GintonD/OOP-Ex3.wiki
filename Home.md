@@ -1,5 +1,6 @@
 Welcome to the OOP-Ex3 wiki!
 
+![](https://github.com/GintonD/OOP-Ex3/blob/master/data/A1.png?raw=true)
 The Game Maze of Waze of Ginton & Meir..
 
 ### **Table Of Contents:**
